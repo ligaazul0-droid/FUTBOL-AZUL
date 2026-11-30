@@ -287,3 +287,61 @@ footer {
     width: 100px;
     height: auto;
 }
+
+.tabla-posiciones {
+    padding: 15px;
+}
+
+.tabla-posiciones h2 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #10295f;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+td {
+    padding: 10px 4px;
+    text-align: center;
+    color: white;
+}
+
+td:nth-child(2) {
+    text-align: left;
+    font-weight: 600;
+}
+
+.semi {
+    background: #0f4fc9;
+    font-weight: bold;
+}
+
+.final {
+    background: #1f6fff;
+}
+
+.descenso {
+    background: #c71c1c;
+    font-weight: bold;
+}
+
+table tr:not(.semi):not(.final):not(.descenso) {
+    background: white;
+    color: #10295f;
+}
+
+table tr:not(.semi):not(.final):not(.descenso) td {
+    color: #10295f;
+}
+
+.leyenda {
+    margin-top: 20px;
+    color: white;
+    line-height: 1.8;
+}
