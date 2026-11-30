@@ -528,10 +528,10 @@ td:first-child {
 }
 
 .lider {
-    background: #0a1f4f !important;
+background: #0a1f4f !important;
 }
-
+ 
 .lider td {
-    color: white !important;
-    font-weight: bold;
+color: white !important;
+font-weight: bold;
 }
