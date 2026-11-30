@@ -350,3 +350,8 @@ td:first-child {
     width: 25px;
     font-weight: bold;
 }
+
+.encabezado-tabla {
+    background: #081938;
+    font-weight: bold;
+}
