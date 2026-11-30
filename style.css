@@ -315,6 +315,7 @@ td {
 td:nth-child(2) {
     text-align: left;
     font-weight: 600;
+    width: 120px;
 }
 
 .semi {
@@ -344,4 +345,9 @@ table tr:not(.semi):not(.final):not(.descenso) td {
     margin-top: 20px;
     color: white;
     line-height: 1.8;
+}
+
+td:first-child {
+    width: 25px;
+    font-weight: bold;
 }
