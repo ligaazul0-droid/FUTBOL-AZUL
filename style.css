@@ -309,13 +309,15 @@ table {
 th {
     background: #0a1f4f;
     color: white;
-    padding: 12px;
+    padding: 8px 5px;
+    font-size: 14px;
 }
 
 td {
     text-align: center;
-    padding: 12px;
+    padding: 8px 5px;
     color: white;
+    font-size: 14px;
 }
 
 tr {
@@ -341,4 +343,16 @@ tr {
 .leyenda {
     margin-top: 20px;
     color: white;
+}
+
+th:first-child,
+td:first-child {
+    width: 35px;
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+    text-align: left;
+    width: 140px;
+    font-weight: 600;
 }
