@@ -532,5 +532,6 @@ td:first-child {
 }
 
 .lider td {
+    color: white !important;
     font-weight: bold;
 }
