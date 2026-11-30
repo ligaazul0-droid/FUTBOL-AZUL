@@ -438,3 +438,34 @@ td:first-child {
 }
 
 }
+
+.jornada {
+    text-align: center;
+    color: #4db8ff;
+    margin-bottom: 20px;
+}
+
+.vivo {
+    border: 2px solid #ff3b30;
+}
+
+.vivo .fecha {
+    color: #ff3b30;
+}
+
+.alineaciones {
+    width: 100%;
+    border: none;
+    background: #0f4fc9;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.alineaciones:hover {
+    background: #1f6fff;
+}
