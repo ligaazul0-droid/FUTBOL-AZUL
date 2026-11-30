@@ -477,3 +477,11 @@ td:first-child {
 .finalizado .fecha {
     color: #dc2626;
 }
+
+.finalizado {
+    border: 2px solid #dc2626;
+}
+
+.finalizado .fecha {
+    color: #dc2626;
+}
