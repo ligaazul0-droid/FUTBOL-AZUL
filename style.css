@@ -485,3 +485,52 @@ td:first-child {
 .finalizado .fecha {
     color: #dc2626;
 }
+
+.goleadores {
+    padding: 15px;
+}
+
+.goleadores h2 {
+    text-align: center;
+    color: #4db8ff;
+    margin-bottom: 20px;
+}
+
+.tabla-goleadores {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-goleadores tr {
+    background: #10295f;
+}
+
+.tabla-goleadores tr td {
+    padding: 14px 8px;
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.tabla-goleadores td:first-child {
+    width: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.tabla-goleadores td:nth-child(2) {
+    font-weight: 600;
+}
+
+.tabla-goleadores td:last-child {
+    text-align: center;
+    font-weight: bold;
+    width: 50px;
+}
+
+.lider {
+    background: #0a1f4f !important;
+}
+
+.lider td {
+    font-weight: bold;
+}
