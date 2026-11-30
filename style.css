@@ -535,3 +535,8 @@ background: #0a1f4f !important;
 color: white !important;
 font-weight: bold;
 }
+
+.tabla-goleadores .lider td {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
