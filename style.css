@@ -528,7 +528,7 @@ td:first-child {
 }
 
 .lider {
-    background: #2757c5 !important;
+    background: #2563eb !important;
 }
  
 .lider td {
@@ -539,4 +539,13 @@ font-weight: bold;
 .tabla-goleadores .lider td {
     color: #ffffff !important;
     opacity: 1 !important;
+}
+
+.encabezado-goleadores {
+    background: #0a1f4f;
+}
+
+.encabezado-goleadores td {
+    color: white !important;
+    font-weight: bold;
 }
