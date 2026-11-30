@@ -318,9 +318,8 @@ td:nth-child(2) {
     width: 120px;
 }
 
-.semi {
-    background: #0f4fc9;
-    font-weight: bold;
+.semi:first-child {
+    background: #0a1f4f;
 }
 
 .final {
