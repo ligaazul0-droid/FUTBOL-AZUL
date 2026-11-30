@@ -446,11 +446,11 @@ td:first-child {
 }
 
 .vivo {
-    border: 2px solid #ff3b30;
+    border: 2px solid #22c55e;
 }
 
 .vivo .fecha {
-    color: #ff3b30;
+    color: #22c55e;
 }
 
 .alineaciones {
@@ -468,4 +468,12 @@ td:first-child {
 
 .alineaciones:hover {
     background: #1f6fff;
+}
+
+.finalizado {
+    border: 2px solid #dc2626;
+}
+
+.finalizado .fecha {
+    color: #dc2626;
 }
