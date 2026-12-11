@@ -548,4 +548,5 @@ font-weight: bold;
 .encabezado-goleadores td {
     color: white !important;
     font-weight: bold;
+    text-align: center;
 }
