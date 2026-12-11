@@ -556,3 +556,102 @@ font-weight: bold;
 .encabezado-goleadores {
     display: table-row !important;
 }
+
+.favorito {
+    padding: 15px;
+}
+
+.favorito h2 {
+    text-align: center;
+    color: #4db8ff;
+    margin-bottom: 20px;
+}
+
+.favorito-menu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.favorito-menu button {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.activo {
+    background: #2563eb;
+    color: white;
+}
+
+.subtitulo {
+    text-align: center;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.tabla-favoritos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.encabezado-favoritos {
+    background: #0a1f4f;
+}
+
+.encabezado-favoritos td {
+    color: white;
+    font-weight: bold;
+}
+
+.tabla-favoritos tr {
+    background: white;
+}
+
+.tabla-favoritos td {
+    padding: 14px 8px;
+    text-align: center;
+    color: #10295f;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    font-weight: 600;
+}
+
+.lider-favorito {
+    background: #2563eb !important;
+}
+
+.lider-favorito td {
+    color: white !important;
+}
+
+.votar-box {
+    margin-top: 25px;
+    text-align: center;
+    background: #10295f;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.votar-box h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.btn-votar {
+    border: none;
+    background: #22c55e;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota-votos {
+    color: #cfd8dc;
+    margin-top: 10px;
+    font-size: 14px;
+}
