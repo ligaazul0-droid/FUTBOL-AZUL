@@ -662,3 +662,28 @@ font-weight: bold;
     font-size: 15px;
     margin-bottom: 20px;
 }
+
+.favorito-menu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.activo-menu {
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.menu-normal {
+    background: white;
+    color: #2563eb;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+}
