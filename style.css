@@ -557,6 +557,8 @@ font-weight: bold;
     display: table-row !important;
 }
 
+/* FAVORITO */
+
 .favorito {
     padding: 15px;
 }
@@ -564,7 +566,14 @@ font-weight: bold;
 .favorito h2 {
     text-align: center;
     color: #4db8ff;
+    margin-bottom: 10px;
+}
+
+.descripcion-favorito {
+    text-align: center;
+    color: #cfd8dc;
     margin-bottom: 20px;
+    font-size: 15px;
 }
 
 .favorito-menu {
@@ -574,17 +583,22 @@ font-weight: bold;
     margin-bottom: 20px;
 }
 
-.favorito-menu button {
-    border: none;
+.activo-menu {
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
     padding: 10px 18px;
     border-radius: 10px;
-    cursor: pointer;
     font-weight: bold;
 }
 
-.activo {
-    background: #2563eb;
-    color: white;
+.menu-normal {
+    background: white;
+    color: #2563eb;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: bold;
 }
 
 .subtitulo {
@@ -650,40 +664,30 @@ font-weight: bold;
     cursor: pointer;
 }
 
+.btn-votar:hover {
+    background: #16a34a;
+}
+
 .nota-votos {
     color: #cfd8dc;
     margin-top: 10px;
     font-size: 14px;
 }
 
-.descripcion-favorito {
-    text-align: center;
-    color: #cfd8dc;
-    font-size: 15px;
-    margin-bottom: 20px;
-}
+@media (max-width: 768px) {
 
-.favorito-menu {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 20px;
-}
+    .favorito-menu {
+        flex-direction: row;
+    }
 
-.activo-menu {
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
-    padding: 10px 18px;
-    border-radius: 10px;
-    font-weight: bold;
-}
+    .activo-menu,
+    .menu-normal {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
 
-.menu-normal {
-    background: white;
-    color: #2563eb;
-    text-decoration: none;
-    padding: 10px 18px;
-    border-radius: 10px;
-    font-weight: bold;
+    .tabla-favoritos td {
+        padding: 12px 5px;
+        font-size: 14px;
+    }
 }
