@@ -655,3 +655,11 @@ font-weight: bold;
     margin-top: 10px;
     font-size: 14px;
 }
+
+.descripcion-favorito {
+    text-align: center;
+    color: #cfd8dc;
+    font-size: 15px;
+    margin-top: -5px;
+    margin-bottom: 20px;
+}
