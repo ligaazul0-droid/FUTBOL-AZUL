@@ -550,3 +550,8 @@ font-weight: bold;
     font-weight: bold;
     text-align: center;
 }
+
+.tabla-goleadores .encabezado-goleadores td {
+    background: #0a1f4f !important;
+    color: white !important;
+}
