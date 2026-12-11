@@ -691,3 +691,66 @@ font-weight: bold;
         font-size: 14px;
     }
 }
+
+/* HISTORIA */
+
+.historia {
+    padding: 15px;
+}
+
+.historia h2 {
+    text-align: center;
+    color: #4db8ff;
+    margin-bottom: 10px;
+}
+
+.descripcion-historia {
+    text-align: center;
+    color: #cfd8dc;
+    margin-bottom: 20px;
+}
+
+.tabla-historia {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.encabezado-historia {
+    background: #0a1f4f;
+}
+
+.encabezado-historia td {
+    color: white;
+    font-weight: bold;
+}
+
+.tabla-historia tr {
+    background: white;
+}
+
+.tabla-historia td {
+    padding: 14px 8px;
+    text-align: center;
+    color: #10295f;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    font-weight: 600;
+}
+
+.lider-historia {
+    background: #2563eb !important;
+}
+
+.lider-historia td {
+    color: white !important;
+}
+
+.lider-historia a {
+    color: white;
+    text-decoration: none;
+}
+
+.tabla-historia a {
+    color: #10295f;
+    text-decoration: none;
+    font-weight: bold;
+}
